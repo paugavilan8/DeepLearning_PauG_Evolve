@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Datos pesados (superan el límite de 100 MB de GitHub)
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Caché de modelos HuggingFace
+.cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
